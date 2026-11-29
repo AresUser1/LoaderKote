@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "latest_apk": {
-    "version_name": "0.4.21",
-    "version_code": 118,
+    "version_name": "0.4.22",
+    "version_code": 119,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "9e38823f0c2d5e4fe5a062957e3a1242fa5b2785387d729792f50f1a73c63ec0",
-    "size": 18218233,
-    "notes": "Kotogram v0.4.21 (код 118): исправлены падения и засыпание юзербота в фоне, обновлены Kotogram и нативное ядро."
+    "sha256": "100876a700db4dcc72e7ababe4c1aa7439a05a6a3a83f758fae0a89389c7427c",
+    "size": 18429597,
+    "notes": "Kotogram v0.4.22 (код 119): премиум-эмодзи в инлайн-панелях с первой отправки, исправление закрытия панелей и кнопок, поддержка подарков и нативных GIF, хост-сервис аватарок, общие фиксы ядра, интерфейса и Lua 5.4."
   },
   "latest_core": {
-    "version_name": "0.4.21",
-    "version_code": 118,
+    "version_name": "0.4.22",
+    "version_code": 119,
     "url_arm64": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-arm64-v8a.so",
     "url_arm32": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-armeabi-v7a.so",
-    "sha256_arm64": "ab04269f0123f2755a68eecac2df2cf94526b8f560ce195924a8b396ed9214e7",
-    "sha256_arm32": "3112086a96350127aab90178e02fcf34e28655ae864b542fe4849eee406841b8",
-    "size_arm64": 32033392,
-    "size_arm32": 17202344,
-    "notes": "C++20 MTProto ядро v0.4.21 (код 118): исправлены падения юзербота в фоне, обновлены Kotogram и нативное ядро."
+    "sha256_arm64": "10ac211583c4df1fce912c18d9ad9d28f023d4b60a40a56257c6e8792c6e0c72",
+    "sha256_arm32": "665e755d9e2d0fae33e2f3b8f15cb77b2c37ec3e1d6e0a7a76ec117d742d194b",
+    "size_arm64": 32328248,
+    "size_arm32": 17400192,
+    "notes": "C++20 MTProto ядро v0.4.22 (код 119): премиум-эмодзи в инлайн-панелях, фикс кнопок и удаления панелей, сервис аватарок, поддержка подарков и GIF, общие улучшения стабильности и Lua 5.4."
   },
   "sdk": {
-    "version": "0.4.11",
+    "version": "0.4.12",
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip",
-    "sha256": "885afc3d558d7bf8c365deb4a3f9a4e43bdbe7a1e82b175f964574ccce85c2e2",
-    "size": 417327,
-    "description": "SDK Kotogram 0.4.11 (Host versionCode 118): KOTO_SEND_AS_VOICE, KOTO_SEND_AS_PHOTO (WebP→PNG), KOTO_REPLY_TO_TARGET, http_get_ex и RPC каналов/юзернеймов (arm64-v8a + armeabi-v7a)."
+    "sha256": "9efaf708e745dfab1fe6f04868fc365366732209171a288c7ae53c4187a6ef82",
+    "size": 416396,
+    "description": "SDK Kotogram 0.4.12 (Host versionCode 119): хост-сервис telegram.peer.avatar.v1, C++ обёртки koto_services.hpp, обновлённое руководство LUA_GUIDE.md (Lua 5.4), поддержка подарков, нативных GIF и инлайн-панелей (arm64-v8a + armeabi-v7a)."
   },
-  "version": "0.4.21",
-  "version_code": 118,
-  "sha256": "9e38823f0c2d5e4fe5a062957e3a1242fa5b2785387d729792f50f1a73c63ec0",
-  "size": 18218233,
-  "version_name": "0.4.21"
+  "version": "0.4.22",
+  "version_code": 119,
+  "sha256": "100876a700db4dcc72e7ababe4c1aa7439a05a6a3a83f758fae0a89389c7427c",
+  "size": 18429597,
+  "version_name": "0.4.22"
 }
