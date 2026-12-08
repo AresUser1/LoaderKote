@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-08",
   "latest_apk": {
-    "version_name": "0.4.23",
-    "version_code": 120,
+    "version_name": "0.4.24",
+    "version_code": 121,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "a788c7145da9dcff244b6c4a47e9ecb79fc20436f049872b86e34b3b3cfaf647",
-    "size": 18443871,
-    "notes": "Kotogram v0.4.23 (код 120): срочный хотфикс безопасности — строгая проверка прав в инлайн-боте и системных панелях, команды .on/.off доступны только владельцу."
+    "sha256": "beedb7a3b62810a68af3ff67a19c4baa8ac3d879040b4bbe1d848e7e045bc663",
+    "size": 23914671,
+    "notes": "Kotogram v0.4.24 (код 121): 60+ новых системных MTProto и хост-сервисов (Host 121), расширенные события и обновление Lua 5.4, полная RU/EN локализация всех 14 системных модулей и оверлей-панели, автоматическое быстрое кэширование пользователей (stale-while-revalidate) и SDK 0.4.13."
   },
   "latest_core": {
-    "version_name": "0.4.23",
-    "version_code": 120,
+    "version_name": "0.4.24",
+    "version_code": 121,
     "url_arm64": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-arm64-v8a.so",
     "url_arm32": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-armeabi-v7a.so",
-    "sha256_arm64": "71b55d89632a33ead94d6961e11937e9a4a2ab100253eeb6898a02075f7749a2",
-    "sha256_arm32": "f25c8ceca936efe05157d6ee349380aecb17799c42ae3f02b1a46ef55de19183",
-    "size_arm64": 32348728,
-    "size_arm32": 17414448,
-    "notes": "C++20 MTProto ядро v0.4.23 (код 120): хотфикс безопасности инлайн-бота и системных панелей, .on/.off только для владельца."
+    "sha256_arm64": "7f05eed934da4f939ab260eca2d4845dbab9f593cd13054b7d3f44d163f28e90",
+    "sha256_arm32": "595a7f7c8d3b4aaf8918cf3ce06027654fa8cb84828c80f2cc6800e1a8fc529b",
+    "size_arm64": 40508552,
+    "size_arm32": 24140208,
+    "notes": "C++20 MTProto ядро v0.4.24 (код 121): 60+ новых хост-сервисов, расширенные события watcher/Lua 5.4, RU/EN локализация системных модулей и автоматическое быстрое кэширование пользователей."
   },
   "sdk": {
-    "version": "0.4.12",
+    "version": "0.4.13",
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip",
-    "sha256": "9efaf708e745dfab1fe6f04868fc365366732209171a288c7ae53c4187a6ef82",
-    "size": 416396,
-    "description": "SDK Kotogram 0.4.12 (Host versionCode 119+): хост-сервис telegram.peer.avatar.v1, C++ обёртки koto_services.hpp, обновлённое руководство LUA_GUIDE.md (Lua 5.4), поддержка подарков, нативных GIF и инлайн-панелей (arm64-v8a + armeabi-v7a)."
+    "sha256": "4ea9b9a3d3b77e91c1f439605c38c95e16fefa986586452fb58e25a3776897c5",
+    "size": 429529,
+    "description": "SDK Kotogram 0.4.13 (Host versionCode 121+): 60+ новых хост-сервисов MTProto и Kotogram, C++20 обёртки koto_services.hpp и koto_utils.hpp, обновлённое руководство LUA_GUIDE.md (Lua 5.4, хуки событий, таймеры, tl_invoke, host_call), поддержка arm64-v8a + armeabi-v7a."
   },
-  "version": "0.4.23",
-  "version_code": 120,
-  "sha256": "a788c7145da9dcff244b6c4a47e9ecb79fc20436f049872b86e34b3b3cfaf647",
-  "size": 18443871,
-  "version_name": "0.4.23"
+  "version": "0.4.24",
+  "version_code": 121,
+  "sha256": "beedb7a3b62810a68af3ff67a19c4baa8ac3d879040b4bbe1d848e7e045bc663",
+  "size": 23914671,
+  "version_name": "0.4.24"
 }
