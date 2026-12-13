@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![APK 0.4.24](https://img.shields.io/badge/APK-0.4.24-7F52FF?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
+[![APK 0.4.25](https://img.shields.io/badge/APK-0.4.25-7F52FF?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
 [![Architecture](https://img.shields.io/badge/Arch-universal%20(arm64%20%2B%20arm32)-blue?style=for-the-badge)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -11,7 +11,7 @@
 **Автономный нативный юзербот-клиент Telegram для Android с плавающим HUD и поддержкой модулей**  
 *Высокоскоростное C++20 ядро MTProto v2.0 • Модули на Lua 5.4 и C • Онлайн-обновления OTA • Защита сессий*
 
-[📥 Скачать APK](#-быстрый-старт-и-скачивание) • [✨ Возможности](#-основные-возможности) • [🧩 Модули](#-управление-и-разработка-модулей) • [📋 Что нового](#-список-изменений-v0424--код-121) • [📦 Все релизы](https://github.com/AresUser1/LoaderKote/releases)
+[📥 Скачать APK](#-быстрый-старт-и-скачивание) • [✨ Возможности](#-основные-возможности) • [🧩 Модули](#-управление-и-разработка-модулей) • [📋 Что нового](#-список-изменений-v0425--код-122) • [📦 Все релизы](https://github.com/AresUser1/LoaderKote/releases)
 
 </div>
 
@@ -21,8 +21,8 @@
 
 | Файл | Версия | Описание | Ссылка для загрузки |
 | :--- | :---: | :--- | :--- |
-| 📱 **KoteLoader APK** | **`v0.4.24 (код 121)`** | Универсальное приложение Android 8.0+ (`arm64-v8a` + `armeabi-v7a` 32-bit) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/koteloader.apk) |
-| 🧰 **Kote Module SDK Kit** | **`v0.4.13 (Host 121+)`** | Полный набор под Host 121+ для сборки модулей под 32-бит и 64-бит (.so C ABI 3 & .lua) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/kote-module-sdk.zip) |
+| 📱 **KoteLoader APK** | **`v0.4.25 (код 122)`** | Универсальное приложение Android 8.0+ (`arm64-v8a` + `armeabi-v7a` 32-bit) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/koteloader.apk) |
+| 🧰 **Kote Module SDK Kit** | **`v0.4.14 (Host 122+)`** | Полный набор под Host 122+ (MTProto Layer 237) для сборки модулей под 32-бит и 64-бит (.so C ABI 3 & .lua) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/kote-module-sdk.zip) |
 
 ### 📱 Инструкция по установке APK:
 1. Скачайте файл **`koteloader.apk`** по ссылке выше.
@@ -141,7 +141,16 @@ end
 
 ---
 
-## 📋 Список изменений (v0.4.24 / код 121)
+## 📋 Список изменений (v0.4.25 / код 122)
+
+* 📡 **Обновление ядра до MTProto Layer 237**:
+  * Добавлена полная поддержка **Rich Messages** (HTML / Markdown / блоки) напрямую для Premium-аккаунтов и через встроенного инлайн-бота, а также поддержка HTML-виджетов и настроек бота.
+  * 100% поддержка топиков форумов и каналов (реакции, статистика, комментарии, предложка, настройки), а также выполнение любых хост-сервисов от имени твинков (`account_id`).
+* ⚡ **Улучшения стабильности и скорости**:
+  * Авточтение в каналах теперь засчитывает просмотры постов, ускорена работа нажатия кнопок без 15-секундных зависаний и исправлена мгновенная остановка команд.
+  * Обновлён `Kote Module SDK v0.4.14 (Host 122)` (`kote-module-sdk.zip`, 35 новых Lua-функций), добавлены новые модули в каталог и расширена их поддержка.
+
+### v0.4.24 / код 121
 
 * 🧩 **60+ новых системных MTProto и хост-сервисов (Host 121)**:
   * Расширенный набор сервисов для сообщений, медиа, форумов, чатов, администрирования, папок, стикеров, сторис, инлайн-запросов, а также `telegram.tl.invoke.v1`, `http.request.v1`, `koto.msg_meta.v1`, `koto.reply_meta.v1`, `koto.chat_full.v1` (с поддержкой твинков), `koto.timer.*` и `koto.overlay_bar.v1`.

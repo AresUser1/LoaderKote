@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "latest_apk": {
-    "version_name": "0.4.24",
-    "version_code": 121,
+    "version_name": "0.4.25",
+    "version_code": 122,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "beedb7a3b62810a68af3ff67a19c4baa8ac3d879040b4bbe1d848e7e045bc663",
-    "size": 23914671,
-    "notes": "Kotogram v0.4.24 (код 121): 60+ новых системных MTProto и хост-сервисов (Host 121), расширенные события и обновление Lua 5.4, полная RU/EN локализация всех 14 системных модулей и оверлей-панели, автоматическое быстрое кэширование пользователей (stale-while-revalidate) и SDK 0.4.13."
+    "sha256": "815dadfc7675cba3cb86dee2fa080853fc0a8c834c817b6b373050705da188a8",
+    "size": 25762397,
+    "notes": "Kotogram v0.4.25 (код 122): обновление ядра до MTProto Layer 237, полная поддержка Rich Messages, топиков форумов и каналов, поддержка твинков (account_id), улучшения стабильности и скорости, обновлённый SDK 0.4.14 и поддержка новых модулей."
   },
   "latest_core": {
-    "version_name": "0.4.24",
-    "version_code": 121,
+    "version_name": "0.4.25",
+    "version_code": 122,
     "url_arm64": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-arm64-v8a.so",
     "url_arm32": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-armeabi-v7a.so",
-    "sha256_arm64": "7f05eed934da4f939ab260eca2d4845dbab9f593cd13054b7d3f44d163f28e90",
-    "sha256_arm32": "595a7f7c8d3b4aaf8918cf3ce06027654fa8cb84828c80f2cc6800e1a8fc529b",
-    "size_arm64": 40508552,
-    "size_arm32": 24140208,
-    "notes": "C++20 MTProto ядро v0.4.24 (код 121): 60+ новых хост-сервисов, расширенные события watcher/Lua 5.4, RU/EN локализация системных модулей и автоматическое быстрое кэширование пользователей."
+    "sha256_arm64": "a7858e8a3838ed6a997b80fb733d1806e101f535d9b99fdfe349ed3dde3d562a",
+    "sha256_arm32": "483e9e9c0bb7ac6378ba9a1318fa29a522ce359c7bb7d81b1d7d89a67f4eb14c",
+    "size_arm64": 44759056,
+    "size_arm32": 26725456,
+    "notes": "C++20 MTProto ядро v0.4.25 (код 122, Layer 237): Rich Messages, 100% топики и каналы, поддержка твинков в сервисах, автопросмотры каналов и улучшения стабильности."
   },
   "sdk": {
-    "version": "0.4.13",
+    "version": "0.4.14",
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip",
-    "sha256": "4ea9b9a3d3b77e91c1f439605c38c95e16fefa986586452fb58e25a3776897c5",
-    "size": 429529,
-    "description": "SDK Kotogram 0.4.13 (Host versionCode 121+): 60+ новых хост-сервисов MTProto и Kotogram, C++20 обёртки koto_services.hpp и koto_utils.hpp, обновлённое руководство LUA_GUIDE.md (Lua 5.4, хуки событий, таймеры, tl_invoke, host_call), поддержка arm64-v8a + armeabi-v7a."
+    "sha256": "7d38d649567727414e42be3d101ca4fb7df12c48e627d643f990825d462752ff",
+    "size": 953586,
+    "description": "SDK Kotogram 0.4.14 (Host versionCode 122+, Layer 237): Rich Messages (Premium + Inline), HTML-виджеты, 100% сервисы топиков и каналов, 31 новая C++20 обёртка и 35 Lua-функций, поддержка arm64-v8a + armeabi-v7a."
   },
-  "version": "0.4.24",
-  "version_code": 121,
-  "sha256": "beedb7a3b62810a68af3ff67a19c4baa8ac3d879040b4bbe1d848e7e045bc663",
-  "size": 23914671,
-  "version_name": "0.4.24"
+  "version": "0.4.25",
+  "version_code": 122,
+  "sha256": "815dadfc7675cba3cb86dee2fa080853fc0a8c834c817b6b373050705da188a8",
+  "size": 25762397,
+  "version_name": "0.4.25"
 }
