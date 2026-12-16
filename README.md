@@ -2,16 +2,16 @@
 
 <div align="center">
 
-[![APK 0.4.26](https://img.shields.io/badge/APK-0.4.26-7F52FF?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
-[![Architecture](https://img.shields.io/badge/Arch-universal%20(arm64%20%2B%20arm32)-blue?style=for-the-badge)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
+[![APK 0.4.27](https://img.shields.io/badge/APK-0.4.27-7F52FF?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
+[![Platform](https://img.shields.io/badge/Platform-Android%208.0%E2%80%9317%2B%20(16KB)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
+[![Architecture](https://img.shields.io/badge/Arch-universal%20(arm64%2016KB%20%2B%20arm32)-blue?style=for-the-badge)](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 [![Releases](https://img.shields.io/badge/Releases-GitHub-orange?style=for-the-badge&logo=github)](https://github.com/AresUser1/LoaderKote/releases)
 
 **Автономный нативный юзербот-клиент Telegram для Android с плавающим HUD и поддержкой модулей**  
 *Высокоскоростное C++20 ядро MTProto v2.0 • Модули на Lua 5.4 и C • Онлайн-обновления OTA • Защита сессий*
 
-[📥 Скачать APK](#-быстрый-старт-и-скачивание) • [✨ Возможности](#-основные-возможности) • [🧩 Модули](#-управление-и-разработка-модулей) • [📋 Что нового](#-список-изменений-v0426--код-123) • [📦 Все релизы](https://github.com/AresUser1/LoaderKote/releases)
+[📥 Скачать APK](#-быстрый-старт-и-скачивание) • [✨ Возможности](#-основные-возможности) • [🧩 Модули](#-управление-и-разработка-модулей) • [📋 Что нового](#-список-изменений-v0427--код-124) • [📦 Все релизы](https://github.com/AresUser1/LoaderKote/releases)
 
 </div>
 
@@ -21,8 +21,8 @@
 
 | Файл | Версия | Описание | Ссылка для загрузки |
 | :--- | :---: | :--- | :--- |
-| 📱 **KoteLoader APK** | **`v0.4.26 (код 123)`** | Универсальное приложение Android 8.0+ (`arm64-v8a` + `armeabi-v7a` 32-bit) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/koteloader.apk) |
-| 🧰 **Kote Module SDK Kit** | **`v0.4.14 (Host 122+)`** | Полный набор под Host 122+ (MTProto Layer 237) для сборки модулей под 32-бит и 64-бит (.so C ABI 3 & .lua) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/kote-module-sdk.zip) |
+| 📱 **KoteLoader APK** | **`v0.4.27 (код 124)`** | Универсальное приложение Android 8.0–17+ (`arm64-v8a` 16 KB + `armeabi-v7a`) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/koteloader.apk) |
+| 🧰 **Kote Module SDK Kit** | **`v0.4.15 (Host 124+)`** | Полный набор под Host 124+ (MTProto Layer 237, Android 15–17+ 16 KB) для сборки модулей (.so C ABI 3 & .lua) | [**GitHub**](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip) • [**GitFlic (РФ)**](https://gitflic.ru/project/koteyka/koteloader/blob/raw?file=dist/kote-module-sdk.zip) |
 
 ### 📱 Инструкция по установке APK:
 1. Скачайте файл **`koteloader.apk`** по ссылке выше.
@@ -140,6 +140,19 @@ end
 Полное руководство по разработке: 📖 `LUA_GUIDE.md` и `README.md` внутри архива SDK [kote-module-sdk.zip](https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip).
 
 ---
+
+## 📋 Список изменений (v0.4.27 / код 124)
+
+* 📱 **Полная поддержка 16 KB страниц памяти (Android 15 / 16 / 17+)**:
+  * Все нативные `.so`-библиотеки приложения, песочницы и встроенных системных модулей выровнены на `0x4000` (16 КБ) и собраны со статическим STL (`c++_static`) — без предупреждений о режиме совместимости на новых Android и с полной обратной совместимостью со старыми устройствами.
+* 🧬 **100% покрытие MTProto Layer 237 и расширение хост-сервисов**:
+  * В библиотеке ядра доступны все 913 / 913 RPC-методов по всем 29 пространствам имён Layer 237 + фабрики TL-типов.
+  * Улучшен сервис `telegram.tl.invoke.v1`: рекурсивный авто-резолв пиров/каналов/пользователей на любой глубине (включая массивы), поддержка `"me"`/`"self"` и `"random_id": "auto"`, а также автоматическое кэширование `users`/`chats` из любого ответа.
+* ⚡ **Асинхронность, твинки и стабильность**:
+  * Удвоены пулы воркеров ядра (`command_workers=16`, `module_workers=24`, `read_queue=512`), команды статуса и остановки не блокируются фоновыми задачами.
+  * Изолирован кэш `access_hash` твинков с автопрогревом диалогов при подключении.
+  * Исправлен выход из аккаунта (полная очистка файлов сессии) и добавлен авто-повтор `EditSelf` при ошибках `CHANNEL_INVALID` / `USER_ID_INVALID`.
+  * Обновлён **Kote Module SDK 0.4.15 (Host 124+)** с руководством по 16 KB сборке под Android 15–17+ и `koto_tl_builders.hpp`.
 
 ## 📋 Список изменений (v0.4.26 / код 123)
 

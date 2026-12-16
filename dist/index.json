@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "latest_apk": {
-    "version_name": "0.4.26",
-    "version_code": 123,
+    "version_name": "0.4.27",
+    "version_code": 124,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "ffaa7b26f7ddf49768bebc7052099eaef9137d6c9970873225877e643884cc96",
-    "size": 25762564,
-    "notes": "Kotogram v0.4.26 (код 123): хотфикс песочницы модулей (:modsandbox) — устранён рассинхрон токенов после аварийного перезапуска песочницы."
+    "sha256": "c07d4f22e897a7dc74b2f0eaecbce1613556c31ef326f195d560c72fa79dd3a0",
+    "size": 25695245,
+    "notes": "Kotogram v0.4.27 (код 124): полная поддержка 16 KB страниц памяти (Android 15/16/17+), 100% покрытие MTProto Layer 237 (913/913 RPC), улучшенный telegram.tl.invoke.v1, ускорение асинхронных пулов, изолированный кэш твинков, исправление выхода из аккаунта и EditSelf."
   },
   "latest_core": {
-    "version_name": "0.4.25",
-    "version_code": 122,
+    "version_name": "0.4.27",
+    "version_code": 124,
     "url_arm64": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-arm64-v8a.so",
     "url_arm32": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/libkotocore-armeabi-v7a.so",
-    "sha256_arm64": "a7858e8a3838ed6a997b80fb733d1806e101f535d9b99fdfe349ed3dde3d562a",
-    "sha256_arm32": "483e9e9c0bb7ac6378ba9a1318fa29a522ce359c7bb7d81b1d7d89a67f4eb14c",
-    "size_arm64": 44759056,
-    "size_arm32": 26725456,
-    "notes": "C++20 MTProto ядро v0.4.25 (код 122, Layer 237): Rich Messages, 100% топики и каналы, поддержка твинков в сервисах, автопросмотры каналов и улучшения стабильности."
+    "sha256_arm64": "cb084f2a3de0d2f0471a898a4a95ec761bef36c59a3050f3479ec6012fdbb4f3",
+    "sha256_arm32": "bea2eca7b284bed6fdef07dccf37088e18aa0a7d43ce43886ffafa5ce010eb53",
+    "size_arm64": 45597384,
+    "size_arm32": 27212704,
+    "notes": "C++20 MTProto ядро v0.4.27 (код 124, Layer 237, 16 KB): 913/913 RPC, рекурсивный авто-резолв и автокэш в telegram.tl.invoke.v1, удвоенные пулы воркеров, изолированный кэш твинков."
   },
   "sdk": {
-    "version": "0.4.14",
+    "version": "0.4.15",
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/kote-module-sdk.zip",
-    "sha256": "7d38d649567727414e42be3d101ca4fb7df12c48e627d643f990825d462752ff",
-    "size": 953586,
-    "description": "SDK Kotogram 0.4.14 (Host versionCode 122+, Layer 237): Rich Messages (Premium + Inline), HTML-виджеты, 100% сервисы топиков и каналов, 31 новая C++20 обёртка и 35 Lua-функций, поддержка arm64-v8a + armeabi-v7a."
+    "sha256": "010ef956ca0773befb057c280fb4d399775abe95dd833db02eaf426eaeef5ee0",
+    "size": 278589,
+    "description": "SDK Kotogram 0.4.15 (Host versionCode 124+, Layer 237): обязательная поддержка 16 KB (Android 15/16/17+, -Wl,-z,max-page-size=16384 и -static-libstdc++), koto_tl_builders.hpp для 913 RPC Layer 237, поддержка arm64-v8a + armeabi-v7a."
   },
-  "version": "0.4.26",
-  "version_code": 123,
-  "sha256": "ffaa7b26f7ddf49768bebc7052099eaef9137d6c9970873225877e643884cc96",
-  "size": 25762564,
-  "version_name": "0.4.26"
+  "version": "0.4.27",
+  "version_code": 124,
+  "sha256": "c07d4f22e897a7dc74b2f0eaecbce1613556c31ef326f195d560c72fa79dd3a0",
+  "size": 25695245,
+  "version_name": "0.4.27"
 }
