@@ -2,12 +2,12 @@
   "schema": 1,
   "updated": "2026-12-16",
   "latest_apk": {
-    "version_name": "0.4.27",
-    "version_code": 124,
+    "version_name": "0.4.28",
+    "version_code": 125,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "c07d4f22e897a7dc74b2f0eaecbce1613556c31ef326f195d560c72fa79dd3a0",
-    "size": 25695245,
-    "notes": "Kotogram v0.4.27 (код 124): полная поддержка 16 KB страниц памяти (Android 15/16/17+), 100% покрытие MTProto Layer 237 (913/913 RPC), улучшенный telegram.tl.invoke.v1, ускорение асинхронных пулов, изолированный кэш твинков, исправление выхода из аккаунта и EditSelf."
+    "sha256": "085f374cdedcbb346e9b69b41004f08da127878a93c7a8d5b83a71f04607cd43",
+    "size": 26477712,
+    "notes": "Kotogram v0.4.28 (код 125): хотфикс совместимости модулей — в APK добавлена 16 KB-выровненная libc++_shared.so (0x4000), чтобы все ранее установленные и сторонние C++ модули загружались сразу без переустановки при полной поддержке Android 15/16/17+."
   },
   "latest_core": {
     "version_name": "0.4.27",
@@ -27,9 +27,9 @@
     "size": 278589,
     "description": "SDK Kotogram 0.4.15 (Host versionCode 124+, Layer 237): обязательная поддержка 16 KB (Android 15/16/17+, -Wl,-z,max-page-size=16384 и -static-libstdc++), koto_tl_builders.hpp для 913 RPC Layer 237, поддержка arm64-v8a + armeabi-v7a."
   },
-  "version": "0.4.27",
-  "version_code": 124,
-  "sha256": "c07d4f22e897a7dc74b2f0eaecbce1613556c31ef326f195d560c72fa79dd3a0",
-  "size": 25695245,
-  "version_name": "0.4.27"
+  "version": "0.4.28",
+  "version_code": 125,
+  "sha256": "085f374cdedcbb346e9b69b41004f08da127878a93c7a8d5b83a71f04607cd43",
+  "size": 26477712,
+  "version_name": "0.4.28"
 }
