@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "latest_apk": {
-    "version_name": "0.4.28",
-    "version_code": 125,
+    "version_name": "0.4.29",
+    "version_code": 126,
     "url": "https://raw.githubusercontent.com/AresUser1/LoaderKote/main/dist/koteloader.apk",
-    "sha256": "085f374cdedcbb346e9b69b41004f08da127878a93c7a8d5b83a71f04607cd43",
-    "size": 26477712,
-    "notes": "Kotogram v0.4.28 (код 125): хотфикс совместимости модулей — в APK добавлена 16 KB-выровненная libc++_shared.so (0x4000), чтобы все ранее установленные и сторонние C++ модули загружались сразу без переустановки при полной поддержке Android 15/16/17+."
+    "sha256": "0b58d96d15dad7fcdbb2cc38965b3424ca5bd3c66e63b4ac259b0be99848bb90",
+    "size": 26477908,
+    "notes": "Kotogram v0.4.29 (код 126): хотфикс Android 12–16+ — устранён краш ForegroundServiceDidNotStartInTimeException в KotoService при запуске/обновлении APK (мгновенный startForeground() до загрузки нативного ядра и вынос syncSettingsToNative в IO)."
   },
   "latest_core": {
     "version_name": "0.4.27",
@@ -27,9 +27,9 @@
     "size": 278589,
     "description": "SDK Kotogram 0.4.15 (Host versionCode 124+, Layer 237): обязательная поддержка 16 KB (Android 15/16/17+, -Wl,-z,max-page-size=16384 и -static-libstdc++), koto_tl_builders.hpp для 913 RPC Layer 237, поддержка arm64-v8a + armeabi-v7a."
   },
-  "version": "0.4.28",
-  "version_code": 125,
-  "sha256": "085f374cdedcbb346e9b69b41004f08da127878a93c7a8d5b83a71f04607cd43",
-  "size": 26477712,
-  "version_name": "0.4.28"
+  "version": "0.4.29",
+  "version_code": 126,
+  "sha256": "0b58d96d15dad7fcdbb2cc38965b3424ca5bd3c66e63b4ac259b0be99848bb90",
+  "size": 26477908,
+  "version_name": "0.4.29"
 }
